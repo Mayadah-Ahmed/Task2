@@ -1,0 +1,6 @@
+@"
+.idea/
+*.iml
+target/
+**/target/
+"@ | Set-Content .gitignore
